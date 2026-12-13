@@ -1,6 +1,6 @@
-<main style="padding: 24px; font-family: sans-serif;">
-  <h1>Halo, {{ nama }}!</h1>
-  <p>Angka sekarang: <strong>{{ counter }}</strong></p>
+<main>
+  <h1>halo {{ name }}</h1>
+  <p>Angka <strong>{{ counter }}</strong> </p>
 
   <button (click)="tambah()">Tambah +1</button>
   <button (click)="kurang()" [disabled]="counter === 0">Kurang -1</button>
