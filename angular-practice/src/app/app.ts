@@ -1,13 +1,15 @@
-import { Component } from "@angular/core";
+import { Component, signal } from '@angular/core';
+import { RouterOutlet } from '@angular/router';
 
 @Component({
+  // imports: [RouterOutlet],
   selector: 'app-root',
-  standalone: true,
-  templateUrl: './app.html',
   styleUrl: './app.scss',
+  templateUrl: './app.html',
 })
 export class App {
-  nama = 'Yeheskhiel';
+  // protected readonly title = signal('angular-practice');
+  name = 'yeheskhiel';
   counter = 0;
 
   tambah() {
@@ -15,9 +17,7 @@ export class App {
   }
 
   kurang() {
-    if (this.counter > 0) {
-      this.counter--;
-    }
+    this.counter--;
   }
 
   reset() {
